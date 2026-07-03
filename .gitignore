@@ -1,0 +1,17 @@
+# PHP / Composer
+/vendor/
+composer.phar
+.env
+.env.*
+!.env.example
+
+# Logs y cachés
+*.log
+/storage/
+/tmp/
+
+# Editores / SO
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
